@@ -1,0 +1,89 @@
+<!doctype html>
+<html lang="es">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width,initial-scale=1" />
+  <title>Festivales de México</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+  <header class="site-header" role="banner">
+    <div class="header-top">
+      <h1 class="logo">Festivales de México</h1>
+      <nav class="main-nav" aria-label="Menú principal">
+        <a href="#">Inicio</a>
+        <a href="#">Gastronomía</a>
+        <a href="#">Festivales</a>
+        <a href="#">Contacto</a>
+      </nav>
+      <div class="header-welcome" id="welcome-area">
+        <div id="greeting" aria-live="polite">Bienvenido</div>
+        <label for="lang-select" class="visually-hidden">Seleccionar idioma</label>
+        <select id="lang-select" aria-label="Seleccionar idioma">
+          <option value="es">Español</option>
+          <option value="en">English</option>
+          <option value="pt">Português</option>
+        </select>
+      </div>
+    </div>
+    </div>
+    <div class="header-sub">
+      <div class="header-sub-inner">
+        <strong>Bienvenido</strong>
+        <span class="subtext">Descubre festivales, gastronomía y tradiciones mexicanas con enfoque en accesibilidad.</span>
+      </div>
+    </div>
+  </header>
+
+  <div class="page-bg">
+    <main class="content" id="main">
+      <section class="white-card intro" aria-labelledby="gastronomia-title">
+        <h2 id="gastronomia-title">Gastronomía Mexicana</h2>
+        <p class="lead">
+          La cocina mexicana es Patrimonio Inmaterial de la Humanidad. Tacos, mole, tamales y pozole son solo algunos de los ejemplos de su riqueza cultural.
+        </p>
+
+        <h3 class="section-title">Galería de Festivales</h3>
+        <div class="cards gallery" role="list">
+          <article class="card" role="listitem">
+            <img src="imag/dia_muertos.jpg" alt="Ofrenda - Día de Muertos">
+            <div class="card-title">Día de Muertos</div>
+          </article>
+
+          <article class="card" role="listitem">
+            <img src="imag/flores_cempasuchil.jpg" alt="Flores de cempasúchil">
+            <div class="card-title">Flores de Cempasúchil</div>
+          </article>
+
+          <article class="card" role="listitem">
+            <img src="imag/carnavales_mexicanos.jpg" alt="Carnavales Mexicanos">
+            <div class="card-title">Carnavales Mexicanos</div>
+          </article>
+        </div>
+
+        <h3 class="section-title">Contacto</h3>
+        <form class="contact-form" action="#" method="post" novalidate>
+          <label for="nombre">Nombre completo</label>
+          <input id="nombre" name="nombre" type="text" placeholder="Nombre completo" required>
+
+          <label for="email">Correo electrónico</label>
+          <input id="email" name="email" type="email" placeholder="Correo electrónico" required>
+
+          <label for="mensaje">Mensaje</label>
+          <textarea id="mensaje" name="mensaje" rows="5" placeholder="Mensaje"></textarea>
+
+          <button type="submit" class="btn">Enviar</button>
+        </form>
+      </section>
+    </main>
+  </div>
+
+  <footer class="site-footer" role="contentinfo">
+    <div class="footer-inner">
+      <p>© 2025 Festivales de México | Todos los derechos reservados</p>
+    </div>
+  </footer>
+  <script src="script.js"></script>
+</body>
+</html>
